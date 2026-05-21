@@ -1,0 +1,26 @@
+# Sensitive — NEVER commit
+accounts.txt
+tokens.txt
+wallet.txt
+wallet.pub
+accounts/
+all_tokens.json
+bulk_results.json
+.env
+
+# Python / Node
+__pycache__/
+*.pyc
+.venv/
+venv/
+node_modules/
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+
+# OS / IDE
+.DS_Store
+.idea/
+.vscode/
+*.log
+error_*.png
